@@ -1,0 +1,48 @@
+{
+  "project": "Student Data Detective Lab",
+  "audience": "Young learners practising how to trace numerical claims",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Learners (about 24 planned)",
+            "percent": null
+          },
+          {
+            "label": "School or youth group facilitators",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two schools or youth groups",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
